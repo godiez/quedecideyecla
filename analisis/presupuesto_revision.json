@@ -1,0 +1,52 @@
+{
+  "_nota": "Cifras de lo presupuestado copiadas a mano de un documento oficial, para los años en que el portal de datos tiene otras. Sustituyen a las de presupuesto.json, que no se toca; lo gastado sigue saliendo del portal. Cada lista tiene que sumar total_eur. «uv run actas presupuesto» avisa cuando el portal ya coincide y la revisión sobra.",
+  "2026": {
+    "nota": "Presupuesto aprobado definitivamente por el Pleno el 11 de mayo de 2026. El portal tiene todavía el prorrogado.",
+    "fuente": "https://yecla.es/wp-content/uploads/2026/05/11.-BORM-APROBACION-DEFINITIVA-20-de-Mayo.pdf",
+    "fuente_programas": "https://yecla.es/wp-content/uploads/2026/09/GASTOS-DETALLE-PROGRAMAS-MODIFICADO-26.pdf",
+    "total_eur": 37469362,
+    "gastos_capitulos": {
+      "1": 14871899,
+      "2": 15834835,
+      "3": 388000,
+      "4": 3218928,
+      "6": 1608000,
+      "7": 5000,
+      "8": 92700,
+      "9": 1450000
+    },
+    "ingresos_capitulos": {
+      "1": 13867000,
+      "2": 805000,
+      "3": 6323100,
+      "4": 14723462,
+      "5": 115100,
+      "8": 92700,
+      "9": 1543000
+    },
+    "programas": {
+      "01": 1823000,
+      "13": 3992806.48,
+      "15": 2886770.8,
+      "16": 6280850,
+      "17": 969276,
+      "22": 193020,
+      "23": 3503252.72,
+      "24": 329590.8,
+      "31": 290399.6,
+      "32": 3421848,
+      "33": 3766555.2,
+      "34": 2894468,
+      "41": 256680,
+      "42": 82100,
+      "43": 434023,
+      "44": 360660,
+      "45": 131000,
+      "49": 59344,
+      "91": 845577.2,
+      "92": 2833510.2,
+      "93": 1002930,
+      "94": 1111700
+    }
+  }
+}
