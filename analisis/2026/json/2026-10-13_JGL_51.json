@@ -1,0 +1,1009 @@
+{
+  "doc": "2026-10-13_JGL_51",
+  "organo": "JGL",
+  "sesion": 51,
+  "fecha": "2026-10-13",
+  "tipo_sesion": "ordinaria",
+  "paginas": 59,
+  "resumen": "La Junta acepta 485.007 euros de la Comunidad Autónoma para los Servicios Sociales y 57.759 para el equipo de infancia, y paga 280.148,92 euros en facturas (limpieza, espectáculos de la Feria, centro de día, autobús urbano). Adjudica el reasfaltado de varias calles por 48.399 euros, saca a concurso el control de plagas y convoca 320 ayudas para libros escolares. Por las elecciones generales del 29 de noviembre cede locales para la campaña y deniega a Vox mesas informativas en esas fechas.",
+  "puntos": [
+    {
+      "ref": "1",
+      "titulo": "Aprobación del acta de la sesión del 6 de octubre",
+      "categoria": "organizacion",
+      "resumen": "Se aprueba el acta de la sesión anterior, del 6 de octubre de 2026.",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": null,
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "2",
+      "titulo": "Aviso de Patrimonio Cultural sobre obras en bienes de interés cultural",
+      "categoria": "informacion",
+      "resumen": "Se da cuenta de un oficio de la Dirección General de Patrimonio Cultural que recuerda que las obras e instalaciones en bienes de interés cultural deben comunicarse o autorizarse según la ley regional de patrimonio.",
+      "entidades": [
+        {
+          "nombre": "Dirección General de Patrimonio Cultural (CARM)",
+          "cif": null,
+          "tipo": "administracion",
+          "rol": "informa"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "informado",
+      "votacion": "unanimidad",
+      "expediente": "1363800R",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "3.1",
+      "titulo": "Pago de facturas: limpieza, Feria de Septiembre, centro de día y autobús urbano",
+      "categoria": "pago_factura",
+      "resumen": "Se aprueban once facturas: limpieza de edificios municipales, producción de los espectáculos de la Feria de Septiembre, centro de día de mayores, autobús urbano, agua, deportes y socorrismo, Feria del Libro y el montaje de una exposición en la Iglesia Vieja, entre otras.",
+      "entidades": [
+        {
+          "nombre": "Proyectos de Valor Urbano y Servicios Integrales, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "Audiotec Sonido e Iluminación, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "Alma Ata Salud, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "Autobuses Urbanos de Yecla, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "FCC Aqualia, S.A.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "Podium Gestión Integral, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "S.A.T. Aguas de Pinoso",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "Spai Innova Astigitas, S.L.U.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "Asociación Creadores y Artistas Palin",
+          "cif": null,
+          "tipo": "asociacion",
+          "rol": "cobra"
+        }
+      ],
+      "hay_particulares": true,
+      "importe_eur": 280148.92,
+      "importes": [
+        {
+          "concepto": "Suministro de agua, factura 00V-26",
+          "eur": 10452.42,
+          "entidad": "S.A.T. Aguas de Pinoso"
+        },
+        {
+          "concepto": "Centro de Día para personas mayores dependientes, septiembre 2026",
+          "eur": 44174.0,
+          "entidad": "Alma Ata Salud, S.L."
+        },
+        {
+          "concepto": "Servicio de actividades deportivas y socorrismo, septiembre 2026",
+          "eur": 10897.93,
+          "entidad": "Podium Gestión Integral, S.L."
+        },
+        {
+          "concepto": "Limpieza de diversos inmuebles municipales, septiembre 2026 (C.SE.9/25)",
+          "eur": 62491.71,
+          "entidad": "Proyectos de Valor Urbano y Servicios Integrales, S.L."
+        },
+        {
+          "concepto": "Soporte, mantenimiento y asistencia de la aplicación informática SPAI Sical, julio a septiembre 2026 (C.SE.10/25)",
+          "eur": 8433.92,
+          "entidad": "Spai Innova Astigitas, S.L.U."
+        },
+        {
+          "concepto": "Concesión del transporte urbano colectivo en autobús, septiembre 2026",
+          "eur": 29554.7,
+          "entidad": "Autobuses Urbanos de Yecla, S.L."
+        },
+        {
+          "concepto": "Lote 1: producción e infraestructura de actuaciones, conciertos y espectáculos de la Feria de Septiembre 2026 (C.SE.7/26)",
+          "eur": 71390.0,
+          "entidad": "Audiotec Sonido e Iluminación, S.L."
+        },
+        {
+          "concepto": "Contrato menor de montaje y discurso expositivo de las obras «Provisionario», «Cobertura de Animas» y «Bendecidos» en la Iglesia Vieja",
+          "eur": 15677.4,
+          "entidad": "particular"
+        },
+        {
+          "concepto": "Celebración de la Feria del Libro 2026",
+          "eur": 7840.01,
+          "entidad": "Asociación Creadores y Artistas Palin"
+        },
+        {
+          "concepto": "Contrato menor de técnicos, infraestructuras, sonido e iluminación del evento Yecla con Sentido 2026",
+          "eur": 7199.5,
+          "entidad": "Audiotec Sonido e Iluminación, S.L."
+        },
+        {
+          "concepto": "Excesos de consumos municipales de agua 2025",
+          "eur": 12037.33,
+          "entidad": "FCC Aqualia, S.A."
+        }
+      ],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "497255H, 836272P, 941685X, 1132021C, 1149861E, 1174853Q, 1293097T, 1344673C, 1351287N, 1354508M, 1361592A",
+      "lugar": null,
+      "interes": 2
+    },
+    {
+      "ref": "3.2-3.3",
+      "titulo": "Rebaja del 90% del ICIO a dos vecinos por instalar placas solares en casa",
+      "categoria": "fiscal",
+      "resumen": "Se concede a dos particulares la bonificación del 90% del impuesto de construcciones (ICIO) por instalar placas solares para autoconsumo en sus viviendas (inversiones de 8.304,07 y 6.738,28 euros).",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1246322D, 1291237K",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "4",
+      "titulo": "Licencia para legalizar anexos de una vivienda como almacén en el paraje Cañaílla",
+      "categoria": "licencia_obra",
+      "resumen": "Se concede a un particular licencia urbanística para legalizar unos anexos a una vivienda con uso de almacén, con plazos de 6 meses para empezar y 24 para terminar.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1190942M (obras 687/2025)",
+      "lugar": "Paraje Cañaílla, polígono 88, parcela 116",
+      "interes": 1
+    },
+    {
+      "ref": "5.1",
+      "titulo": "Recursos en la oposición de técnico de Atención Temprana: audiencia a las aspirantes",
+      "categoria": "personal",
+      "resumen": "Dos aspirantes recurrieron el resultado de la oposición a una plaza de Técnico Superior del Centro de Desarrollo Infantil y Atención Temprana. Se da a las aspirantes propuestas para la plaza y la bolsa de empleo 15 días para alegar.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "otro",
+      "votacion": "unanimidad",
+      "expediente": "1037112J",
+      "lugar": null,
+      "interes": 2
+    },
+    {
+      "ref": "5.2",
+      "titulo": "Auxiliar administrativo interino para la Agencia de Desarrollo Local (3 meses)",
+      "categoria": "personal",
+      "resumen": "Se nombra de la bolsa de empleo un auxiliar administrativo interino durante tres meses por acumulación de expedientes de becas y ayudas en la Agencia de Desarrollo Local.",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1358561Q",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "5.3",
+      "titulo": "Técnico de Emergencias y Protección Civil por un año, pagado con subvención regional",
+      "categoria": "personal",
+      "resumen": "Se pide al SEF candidatos para nombrar un técnico interino de Emergencias y Protección Civil durante un año, financiado con la subvención de 30.000 euros de la Comunidad Autónoma para las unidades de Protección Civil municipales.",
+      "entidades": [
+        {
+          "nombre": "Servicio Regional de Empleo y Formación (SEF)",
+          "cif": null,
+          "tipo": "organismo_publico",
+          "rol": "selecciona"
+        },
+        {
+          "nombre": "Consejería de Presidencia, Portavocía, Acción Exterior y Emergencias (CARM)",
+          "cif": null,
+          "tipo": "administracion",
+          "rol": "financia"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1359284W",
+      "lugar": null,
+      "interes": 2
+    },
+    {
+      "ref": "5.4",
+      "titulo": "Interino para el Negociado de Estadística ante las elecciones generales",
+      "categoria": "personal",
+      "resumen": "Por la jubilación del responsable de Estadística y la convocatoria de elecciones generales, se nombra de la bolsa un administrativo interino para la plaza vacante, como máximo tres años.",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1360769H",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "5.5",
+      "titulo": "Auxiliar administrativo interino para Obras y Catastro por jubilación",
+      "categoria": "personal",
+      "resumen": "Se nombra de la bolsa un auxiliar administrativo interino para cubrir la plaza del Negociado de Obras y Catastro que queda vacante por jubilación, como máximo tres años.",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1361291H",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "5.6",
+      "titulo": "Técnico de Administración General interino para Gestión Tributaria",
+      "categoria": "personal",
+      "resumen": "Se nombra de la bolsa un técnico de Administración General interino para la jefatura de Gestión Tributaria mientras su titular ocupa de forma accidental el puesto de Tesorero.",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1361304A",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "5.7",
+      "titulo": "Jubilación parcial anticipada de una trabajadora social",
+      "categoria": "personal",
+      "resumen": "Se acepta la jubilación parcial (75% menos de jornada) de una trabajadora social desde el 1 de noviembre, condicionada a contratar a un sustituto; la plaza de relevo irá en la oferta de empleo de 2027.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1206229T",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "5.8",
+      "titulo": "Contrato de un trabajador social para sustituir la jubilación parcial",
+      "categoria": "personal",
+      "resumen": "Se contrata de la bolsa de empleo a un trabajador o trabajadora social a jornada completa para cubrir la jubilación parcial anterior, hasta que la plaza se cubra y como máximo tres años.",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1361921H",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "5.9",
+      "titulo": "Contrato de un técnico de Educación Infantil: se deja sobre la mesa",
+      "categoria": "personal",
+      "resumen": "El asunto se deja sobre la mesa.",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aplazado",
+      "votacion": "unanimidad",
+      "expediente": "1363224R",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "5.10",
+      "titulo": "Excedencia voluntaria de un oficial de albañilería de la Brigada de Obras",
+      "categoria": "personal",
+      "resumen": "Se reconoce a un oficial de 2ª de albañilería la excedencia voluntaria, hasta cinco años, desde noviembre de 2026, sin reserva de puesto.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1360516F",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "5.11-5.12",
+      "titulo": "Denegados los premios por jubilación anticipada a dos ex policías locales",
+      "categoria": "personal",
+      "resumen": "Dos agentes de Policía Local jubilados pedían las indemnizaciones por jubilación del acuerdo de condiciones de trabajo y datos de todos los pagos desde el año 2000. Se deniegan porque los tribunales consideran ilegales esos premios, y se inadmite la petición de información por exigir reelaborarla.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "desestimado",
+      "votacion": "unanimidad",
+      "expediente": "1349544R, 1354113N",
+      "lugar": null,
+      "interes": 2
+    },
+    {
+      "ref": "5.13",
+      "titulo": "Anticipo de sueldo de 1.000 euros a una agente de Policía Local",
+      "categoria": "personal",
+      "resumen": "Se concede a una agente de Policía Local un anticipo de 1.000 euros de su sueldo, que devolverá según el reglamento.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": 1000.0,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1360448M",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "5.14",
+      "titulo": "Permiso de lactancia a un oficial de fontanería",
+      "categoria": "personal",
+      "resumen": "Se concede a un oficial de 1ª de fontanería el permiso de lactancia del 25 de enero al 4 de febrero de 2027.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1360735K",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "6.1",
+      "titulo": "Primera prórroga del contrato del programa de nóminas (BL España Software)",
+      "categoria": "contrato",
+      "resumen": "Se prorroga un año (diciembre 2026 a noviembre 2027) el contrato de mantenimiento y servicio en la nube de la aplicación de nóminas y de la relación de puestos de trabajo (C.SE.5/24), ahora con BL España Software tras absorber a la adjudicataria inicial. El acta no da el importe.",
+      "entidades": [
+        {
+          "nombre": "BL España Software, S.L.U.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "927692M (C.SE.5/24)",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "6.2",
+      "titulo": "Reasfaltado de tramos de Avda. de Murcia, Avda. de la Paz, Lepanto, Rambla y Hernán Cortés",
+      "categoria": "contrato",
+      "resumen": "Se aprueba la memoria valorada y se adjudica como contrato menor el reasfaltado de varios tramos de calles.",
+      "entidades": [
+        {
+          "nombre": "Mediterráneo de Obras y Asfaltos, S.A.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 48399.19,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1360409H",
+      "lugar": "Avda. de Murcia, Avda. de la Paz, calles Lepanto, Rambla y Hernán Cortés",
+      "interes": 2
+    },
+    {
+      "ref": "6.3",
+      "titulo": "Gráficos, vinilos y banderolas para la Iglesia Vieja",
+      "categoria": "contrato",
+      "resumen": "Contrato menor de suministro y colocación de gráficos, vinilos y banderolas en la Iglesia Vieja (Turismo).",
+      "entidades": [
+        {
+          "nombre": "Rotulaciones Meseguer, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 7078.5,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1359518W",
+      "lugar": "Iglesia Vieja",
+      "interes": 1
+    },
+    {
+      "ref": "7.1",
+      "titulo": "Terraza de verano de 20 m² para el bar Los Arcos Café en calle Forte",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se autoriza a la titular, una particular, la terraza del establecimiento Los Arcos Café en la temporada de verano 2026, con las condiciones de la Policía Local.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1333163Q",
+      "lugar": "Calle Forte",
+      "interes": 1
+    },
+    {
+      "ref": "7.2",
+      "titulo": "Puesto en el mercado para una jornada de detección precoz de la diabetes",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se autoriza a la Asociación de Diabéticos del Altiplano un puesto en el mercado de la Plaza Mayor el 11 de noviembre, con carpas, mesas y sillas municipales.",
+      "entidades": [
+        {
+          "nombre": "Asociación de Diabéticos del Altiplano Yecla y Jumilla",
+          "cif": null,
+          "tipo": "asociacion",
+          "rol": "solicita"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1361093H",
+      "lugar": "Plaza Mayor",
+      "interes": 1
+    },
+    {
+      "ref": "7.3",
+      "titulo": "Vox: mesa informativa solo el 24 de octubre; denegadas las de la campaña electoral",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se revoca la autorización dada a Vox Yecla el 6 de octubre: se mantiene la mesa informativa en la Plaza de España el 24 de octubre y se deniegan las del 14 y 25 de noviembre por caer en la campaña de las elecciones generales.",
+      "entidades": [
+        {
+          "nombre": "Vox Yecla",
+          "cif": null,
+          "tipo": "partido",
+          "rol": "solicita"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1357942F",
+      "lugar": "Plaza de España",
+      "interes": 2
+    },
+    {
+      "ref": "7.4",
+      "titulo": "Acompañamiento policial para un recorrido de la Asociación Niodema: sobre la mesa",
+      "categoria": "via_publica_eventos",
+      "resumen": "La petición de acompañamiento policial desde la Plaza de Toros hasta la sala El Palomar se deja sobre la mesa para estudiarla mejor.",
+      "entidades": [
+        {
+          "nombre": "Asociación Niodema",
+          "cif": null,
+          "tipo": "asociacion",
+          "rol": "solicita"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aplazado",
+      "votacion": "unanimidad",
+      "expediente": "1349836Y",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "7.5",
+      "titulo": "No a los bolardos en calle San Pascual; se pondrá una señal de altura máxima",
+      "categoria": "via_publica_eventos",
+      "resumen": "Un vecino pedía bolardos porque los coches suben a la acera. Se deniegan porque impedirían girar a los camiones de bomberos, pero se aprueba una señal de limitación de altura (R-205).",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "desestimado",
+      "votacion": "unanimidad",
+      "expediente": "1294074A",
+      "lugar": "Cruce de calle San Pascual con calle Iberia",
+      "interes": 1
+    },
+    {
+      "ref": "7.6",
+      "titulo": "Denegado el espejo en el cruce de Numancia con Escuelas Pías que pedía el PSOE",
+      "categoria": "via_publica_eventos",
+      "resumen": "El Grupo Municipal Socialista pidió un espejo para mejorar la visibilidad del cruce. La Policía Local lo desaconseja porque estaría demasiado lejos y daría falsa seguridad, y se deniega.",
+      "entidades": [
+        {
+          "nombre": "Grupo Municipal Socialista",
+          "cif": null,
+          "tipo": "grupo_politico",
+          "rol": "solicita"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "denegado",
+      "votacion": "unanimidad",
+      "expediente": "1352711Q",
+      "lugar": "Cruce de calle Numancia con calle Escuelas Pías",
+      "interes": 1
+    },
+    {
+      "ref": "8.1",
+      "titulo": "Auditorio Municipal para la presentación de un libro",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se autoriza a una particular el uso del Auditorio Juan Miguel Benedito el 23 de octubre para presentar un libro, tras pagar al Ayuntamiento el precio público de 120 euros.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": 120.0,
+      "importes": [
+        {
+          "concepto": "Precio público del Auditorio que la interesada paga al Ayuntamiento",
+          "eur": 120.0,
+          "entidad": "particular"
+        }
+      ],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1359824W",
+      "lugar": "Auditorio Municipal Juan Miguel Benedito",
+      "interes": 1
+    },
+    {
+      "ref": "8.2",
+      "titulo": "Sala del Edificio Bioclimático para un reciclaje de entrenadores de fútbol",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se autoriza el uso de una sala el 19 de octubre para una jornada de reciclaje de entrenadores de la Federación de Fútbol de la Región de Murcia, solicitada por un particular.",
+      "entidades": [
+        {
+          "nombre": "Federación de Fútbol de la Región de Murcia (FFRM)",
+          "cif": null,
+          "tipo": "federacion",
+          "rol": "organiza"
+        }
+      ],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1362991T",
+      "lugar": "Edificio Bioclimático",
+      "interes": 1
+    },
+    {
+      "ref": "8.3",
+      "titulo": "Exposición del Círculo Fotográfico Clic Clac bajo la rampa de San Francisco",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se autoriza el salón bajo la rampa de acceso a la Iglesia de San Francisco del 27 de octubre al 12 de noviembre para una exposición de fotografía.",
+      "entidades": [
+        {
+          "nombre": "Asociación Círculo Fotográfico de Yecla Clic Clac",
+          "cif": null,
+          "tipo": "asociacion",
+          "rol": "solicita"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1361071C",
+      "lugar": "Salón bajo la rampa de la Iglesia de San Francisco",
+      "interes": 1
+    },
+    {
+      "ref": "8.4",
+      "titulo": "Confirmaciones de la Parroquia del Niño Jesús en la explanada de San Francisco",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se autoriza la celebración de la Confirmación el 24 de octubre en la explanada de la Iglesia de San Francisco y se prestan 400 sillas.",
+      "entidades": [
+        {
+          "nombre": "Parroquia del Niño Jesús",
+          "cif": null,
+          "tipo": "entidad_religiosa",
+          "rol": "solicita"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1363308J",
+      "lugar": "Explanada de la Iglesia de San Francisco",
+      "interes": 1
+    },
+    {
+      "ref": "8.5-8.7",
+      "titulo": "El AMPA del CEIP La Paz usará el colegio: huerto, acampada y extraescolares",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se autoriza al AMPA del colegio La Paz a usar las instalaciones fuera del horario de clase para cuidar el huerto escolar todo el curso, una jornada de convivencia con acampada los días 17 y 18 de octubre y actividades extraescolares (robótica, inglés, judo, guitarra y ukelele) martes y jueves.",
+      "entidades": [
+        {
+          "nombre": "AMPA del CEIP La Paz",
+          "cif": null,
+          "tipo": "asociacion",
+          "rol": "solicita"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1362721T, 1362753N, 1362797Z",
+      "lugar": "CEIP La Paz",
+      "interes": 1
+    },
+    {
+      "ref": "8.8",
+      "titulo": "Patinaje extraescolar en el CEIP Las Herratillas",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se autoriza al AMPA del colegio Las Herratillas a usar las instalaciones los viernes por la tarde del curso 2026/2027 para la actividad de patinaje que imparte Ahijó Extraescolares.",
+      "entidades": [
+        {
+          "nombre": "AMPA del CEIP Las Herratillas",
+          "cif": null,
+          "tipo": "asociacion",
+          "rol": "solicita"
+        },
+        {
+          "nombre": "Ahijó Extraescolares, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "organiza"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1362693E",
+      "lugar": "CEIP Las Herratillas",
+      "interes": 1
+    },
+    {
+      "ref": "9",
+      "titulo": "Convocatoria de subvenciones a asociaciones juveniles 2026 (4.000 euros)",
+      "categoria": "subvencion_concedida",
+      "resumen": "Se aprueba la convocatoria de ayudas para asociaciones y entidades juveniles sin ánimo de lucro de Yecla, con un máximo de 4.000 euros para actividades de 2026.",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": 4000.0,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1347636R",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "10",
+      "titulo": "320 ayudas para libros y material escolar a familias vulnerables (35.200 euros)",
+      "categoria": "subvencion_concedida",
+      "resumen": "Se aprueba la convocatoria de 320 ayudas de hasta 110 euros para libros y material escolar del curso 2025/2026, para familias en situación de vulnerabilidad social, con un máximo de 35.200 euros.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": 35200.0,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1358365T",
+      "lugar": null,
+      "interes": 2
+    },
+    {
+      "ref": "11",
+      "titulo": "La CARM da 485.007 € para los Servicios Sociales de atención primaria en 2026",
+      "categoria": "subvencion_recibida",
+      "resumen": "Se acepta la subvención directa de la Comunidad Autónoma para mantener el Centro de Servicios Sociales de atención primaria en 2026 (personal, prestaciones básicas y edificios), y el compromiso de financiación municipal de 161.699 euros.",
+      "entidades": [
+        {
+          "nombre": "Consejería de Política Social, Familias e Igualdad (CARM)",
+          "cif": null,
+          "tipo": "administracion",
+          "rol": "paga"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 485007.0,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1362174J",
+      "lugar": null,
+      "interes": 3
+    },
+    {
+      "ref": "12",
+      "titulo": "La CARM da 57.759 € para el equipo de atención a la infancia y la familia (LOPIVI)",
+      "categoria": "subvencion_recibida",
+      "resumen": "Se acepta la subvención nominativa de la Consejería de Política Social para implantar o reforzar el equipo de atención a la infancia y la familia de los Servicios Sociales en 2026.",
+      "entidades": [
+        {
+          "nombre": "Consejería de Política Social, Familias e Igualdad (CARM)",
+          "cif": null,
+          "tipo": "administracion",
+          "rol": "paga"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 57759.31,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1346088R",
+      "lugar": null,
+      "interes": 2
+    },
+    {
+      "ref": "13",
+      "titulo": "Programa definitivo de cursos de la Universidad Popular 2026/2027",
+      "categoria": "servicios_actividades",
+      "resumen": "Se aprueban 25 cursos largos (bolillos, cerámica, pilates, informática, IA para principiantes...) y 17 talleres cortos (catas, cocina, fotografía...); otros 8 quedan pendientes del número de inscritos.",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1319141Q",
+      "lugar": null,
+      "interes": 2
+    },
+    {
+      "ref": "14",
+      "titulo": "Locales y espacios públicos para la campaña de las elecciones generales",
+      "categoria": "organizacion",
+      "resumen": "Para las elecciones generales del 29 de noviembre se ponen a disposición de la Junta Electoral de Zona salones municipales y de institutos y colegios, espacios en las plazas Mayor y de España, farolas y paneles para propaganda; habrá autobús para que voten los vecinos de Raspay.",
+      "entidades": [
+        {
+          "nombre": "Junta Electoral de Zona",
+          "cif": null,
+          "tipo": "organismo_publico",
+          "rol": "recibe"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1361773C",
+      "lugar": null,
+      "interes": 2
+    },
+    {
+      "ref": "15-16",
+      "titulo": "Servicios mínimos de basura, limpieza y jardines en la huelga del 11 de noviembre",
+      "categoria": "servicios_actividades",
+      "resumen": "Ante la huelga general del 11 de noviembre se fijan los servicios mínimos de la empresa concesionaria: 100% en limpieza de mañana y recogida en el casco urbano, 50-70% en otros servicios y 80% en parques y jardines.",
+      "entidades": [
+        {
+          "nombre": "Actúa, Servicios y Medio Ambiente, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "presta"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1362837E, 1363230A",
+      "lugar": null,
+      "interes": 2
+    },
+    {
+      "ref": "17",
+      "titulo": "XXXV Marcha Carche-Arabí del Centro Excursionista (17 de octubre)",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se autoriza y apoya la marcha senderista no competitiva de 45 km de Raspay al Monte Arabí, con las condiciones de los servicios municipales y sin perjuicio de los permisos regionales por los espacios protegidos.",
+      "entidades": [
+        {
+          "nombre": "Centro Excursionista de Yecla",
+          "cif": null,
+          "tipo": "club",
+          "rol": "solicita"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1350237E",
+      "lugar": "Raspay - Sierra del Carche - Monte Arabí",
+      "interes": 1
+    },
+    {
+      "ref": "18",
+      "titulo": "Recorridos y horarios de la visita de la Virgen de la Fuensanta a Yecla",
+      "categoria": "via_publica_eventos",
+      "resumen": "Por el centenario de su coronación, la imagen de la Virgen de la Fuensanta visitará Yecla el 18 y 19 de octubre. Se autorizan los horarios y recorridos, con recepción oficial en el Ayuntamiento y apoyo de Protección Civil.",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1361662Y",
+      "lugar": "Plaza Concejal Sebastián Pérez; Ayuntamiento",
+      "interes": 2
+    },
+    {
+      "ref": "19",
+      "titulo": "Prácticas de un estudiante de Desarrollo de Aplicaciones Web en Informática",
+      "categoria": "convenio",
+      "resumen": "Se autoriza a un estudiante del IES José Luis Castillo Puche a hacer 500 horas de prácticas no remuneradas en el Departamento de Informática municipal.",
+      "entidades": [
+        {
+          "nombre": "IES José Luis Castillo Puche",
+          "cif": null,
+          "tipo": "centro_educativo",
+          "rol": "colabora"
+        }
+      ],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1363661Z",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "20.1-20.2",
+      "titulo": "Planes de seguridad de las obras del camino de la Boca del Cántaro y de calle Rambla",
+      "categoria": "contrato",
+      "resumen": "Se aprueban los planes de seguridad y salud del reasfaltado del camino rural CRA-19 de la Boca del Cántaro y de la renovación del saneamiento de calle Rambla (entre Avda. Literato Azorín y calle Vinaroz).",
+      "entidades": [
+        {
+          "nombre": "Asfaltos y Construcciones Aitana, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "ejecuta"
+        },
+        {
+          "nombre": "Construcciones Martínez Sánchez e Hijo, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "ejecuta"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1354715Z, 1350799K",
+      "lugar": "Camino rural CRA-19 Boca del Cántaro; calle Rambla",
+      "interes": 1
+    },
+    {
+      "ref": "21.1",
+      "titulo": "Licencia para dividir una parcela del Plan Parcial Los Rosales",
+      "categoria": "licencia_obra",
+      "resumen": "Asunto urgente. Se concede a dos particulares licencia para segregar una parcela de 1.288 m² de una finca urbana sin edificar de 2.163 m²; el acta advierte que la solicitud no la firman todos los titulares.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1362662M",
+      "lugar": "Unidad de Actuación del Plan Parcial Los Rosales",
+      "interes": 1
+    },
+    {
+      "ref": "21.2",
+      "titulo": "Licitación del control de plagas, mosquito tigre y legionela (57.534 euros)",
+      "categoria": "contrato",
+      "resumen": "Asunto urgente. Se aprueban los pliegos y se abre el procedimiento abierto para contratar el control de plagas urbanas y mosquitos (lote 1) y la prevención de la legionela (lote 2).",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": 57533.68,
+      "importes": [
+        {
+          "concepto": "Lote 1: control de plagas urbanas y de mosquitos (presupuesto base de licitación)",
+          "eur": 51010.01,
+          "entidad": null
+        },
+        {
+          "concepto": "Lote 2: programa de control y prevención de la legionela (presupuesto base de licitación)",
+          "eur": 6523.67,
+          "entidad": null
+        }
+      ],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1360451Q (C.SE.9/26)",
+      "lugar": null,
+      "interes": 2
+    },
+    {
+      "ref": "21.3",
+      "titulo": "Día Internacional de los Derechos de la Infancia 2026 (10.900 euros)",
+      "categoria": "servicios_actividades",
+      "resumen": "Asunto urgente. La Concejalía de Juventud organizará actividades del 16 al 22 de noviembre con un presupuesto de 10.900 euros, incluido el IV Concurso de Diseño de Chapas.",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": 10900.0,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1358217N",
+      "lugar": null,
+      "interes": 1
+    }
+  ]
+}

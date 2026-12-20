@@ -1,0 +1,1009 @@
+{
+  "doc": "2026-10-06_JGL_50",
+  "organo": "JGL",
+  "sesion": 50,
+  "fecha": "2026-10-06",
+  "tipo_sesion": "ordinaria",
+  "paginas": 53,
+  "resumen": "Se pagan 176.000 euros de la Feria de Septiembre (102.850 solo por el concierto de Omar Montes) y 52.835 euros a Actúa por la recogida de basura de febrero de 2025 con el contrato vencido. Se adjudican la renovación del alcantarillado de la calle Rambla (46.887 €) y el reasfaltado de un camino rural, y se aprueban dos convocatorias de ayudas de 10.000 euros para cultura y fiestas populares. El control de plagas seguirá con las mismas empresas hasta que haya nuevo contrato.",
+  "puntos": [
+    {
+      "ref": "1",
+      "titulo": "Aprobación del acta de la sesión anterior",
+      "categoria": "organizacion",
+      "resumen": "Se aprueba el acta de la sesión del 29 de septiembre de 2026.",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": null,
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "2",
+      "titulo": "Orden regional de pago del Plan de Obras y Servicios 2026-2027",
+      "categoria": "informacion",
+      "resumen": "Se da cuenta de la orden de la Dirección General de Administración Local que concede, compromete y propone el pago al Ayuntamiento de lo que le corresponde del Plan de Obras y Servicios 2026-2027. El acta no dice la cantidad.",
+      "entidades": [
+        {
+          "nombre": "Dirección General de Administración Local (CARM)",
+          "cif": null,
+          "tipo": "administracion",
+          "rol": "financia"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "informado",
+      "votacion": "unanimidad",
+      "expediente": "1360487Q",
+      "lugar": null,
+      "interes": 2
+    },
+    {
+      "ref": "3.1",
+      "titulo": "Pago de facturas: conciertos, carpas y vigilancia de la Feria de Septiembre",
+      "categoria": "pago_factura",
+      "resumen": "Se pagan cinco facturas: la actuación de Omar Montes (102.850 €), las carpas del Real de la Feria, la actuación de Hey Kids, la vigilancia de la Feria y el servicio de prevención de riesgos laborales del personal municipal.",
+      "entidades": [
+        {
+          "nombre": "Quirón Prevención, S.L.U.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "Montajes Arco Mediterráneo, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "Zamara Music, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "Silbato Producciones, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "Selec Global Security, S.A.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 176028.58,
+      "importes": [
+        {
+          "concepto": "Servicio de prevención ajeno: higiene industrial, seguridad, ergonomía y vigilancia de la salud del personal (C.SE.13/23)",
+          "eur": 6085.65,
+          "entidad": "Quirón Prevención, S.L.U."
+        },
+        {
+          "concepto": "Lote 4: alquiler e instalación de carpas del Real de la Feria de Septiembre 2026 (C.SE.7/26)",
+          "eur": 33140.69,
+          "entidad": "Montajes Arco Mediterráneo, S.L."
+        },
+        {
+          "concepto": "Actuación de Omar Montes, Feria de Septiembre 2026",
+          "eur": 102850.0,
+          "entidad": "Zamara Music, S.L."
+        },
+        {
+          "concepto": "Actuación de Hey Kids, 18 de septiembre de 2026, recinto ferial Los Ventorrillos",
+          "eur": 22990.0,
+          "entidad": "Silbato Producciones, S.L."
+        },
+        {
+          "concepto": "Servicio de vigilancia de la Feria de Septiembre 2026",
+          "eur": 10962.24,
+          "entidad": "Selec Global Security, S.A."
+        }
+      ],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "784028D, 1293097T, 1313885Q, 1314633E, 1346952R",
+      "lugar": null,
+      "interes": 3
+    },
+    {
+      "ref": "3.2, 3.4, 3.5",
+      "titulo": "Rebaja del 90% del ICIO a tres vecinos por instalar placas solares",
+      "categoria": "fiscal",
+      "resumen": "Se concede a tres particulares la bonificación del 90% del impuesto de obras (ICIO) por instalar placas solares para autoconsumo en sus viviendas.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "903773Q, 1284308M, 1260587Q",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "3.3",
+      "titulo": "Denegada rebaja del ICIO por placas solares (inversión menor de 6.000 €)",
+      "categoria": "fiscal",
+      "resumen": "Se deniega a un particular la bonificación del 90% del ICIO por placas solares porque la instalación costó 4.240,46 euros sin IVA y la ordenanza exige una inversión mínima de 6.000 euros.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "denegado",
+      "votacion": "unanimidad",
+      "expediente": "1276192P",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "3.6",
+      "titulo": "Indemnización a Actúa por la recogida de basura y limpieza de febrero de 2025",
+      "categoria": "pago_factura",
+      "resumen": "Se reconocen 52.835,46 euros a Actúa Servicios y Medio Ambiente por la diferencia entre lo que le costó prestar en febrero de 2025 el servicio de recogida de residuos y limpieza viaria (con el contrato ya vencido y prorrogado por orden del Pleno) y lo que se le pagó, para evitar el enriquecimiento injusto del Ayuntamiento.",
+      "entidades": [
+        {
+          "nombre": "Actúa Servicios y Medio Ambiente, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 52835.46,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "822994Y",
+      "lugar": null,
+      "interes": 3
+    },
+    {
+      "ref": "3.7",
+      "titulo": "Cuota de 2026 a la asociación Leader del Nordeste de la Región de Murcia",
+      "categoria": "pago_factura",
+      "resumen": "Se pagan 18.000 euros de la cuota municipal de 2026 a la Asociación para el Desarrollo Comarcal del Nordeste de la Región de Murcia (Leader).",
+      "entidades": [
+        {
+          "nombre": "Asociación para el Desarrollo Comarcal del Nordeste de la Región de Murcia (Leader)",
+          "cif": null,
+          "tipo": "asociacion",
+          "rol": "cobra"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 18000.0,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1358434P",
+      "lugar": null,
+      "interes": 2
+    },
+    {
+      "ref": "4.1-4.5",
+      "titulo": "Permiso para empezar las obras de cinco viviendas",
+      "categoria": "licencia_obra",
+      "resumen": "Con el proyecto de ejecución ya presentado, se autoriza a varios particulares a empezar las obras de cinco viviendas que ya tenían licencia: dos viviendas nuevas entre medianeras o en esquina, una reforma y ampliación, una vivienda aislada con garaje y piscina, y una vivienda con piscina en el paraje La Decarada.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1214122F, 1230465E, 1255938J, 1287255E, 1314945N",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "5.1",
+      "titulo": "Lista provisional de aspirantes a la bolsa de abogado de Servicios Sociales y OMIC",
+      "categoria": "personal",
+      "resumen": "Se aprueba la lista provisional de admitidos (9) y excluidos (2) para la bolsa de empleo de abogado (asesor jurídico de Servicios Sociales y OMIC), se nombra el tribunal y se fijan las fechas: valoración de méritos el 19 de noviembre y examen tipo test el 23 de noviembre de 2026.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1292501Q",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "5.2",
+      "titulo": "Cambio en las bases generales de las oposiciones: plazos en días hábiles",
+      "categoria": "personal",
+      "resumen": "Se modifican las bases generales de los procesos selectivos para que el plazo de solicitudes y el de presentar documentación tras aprobar sean de veinte días hábiles, como manda la ley de procedimiento administrativo.",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1043613N",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "5.3",
+      "titulo": "Nueva bolsa de empleo de oficial 1ª de albañilería",
+      "categoria": "personal",
+      "resumen": "Se ordena preparar una nueva bolsa de empleo de oficial de primera de albañilería, que sustituirá a la actual.",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1357634D",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "5.4",
+      "titulo": "Fin de la bolsa de empleo de tractoristas de 2020",
+      "categoria": "personal",
+      "resumen": "Se extingue la bolsa de tractoristas de 2020 para que entre en vigor la nueva aprobada el 8 de septiembre de 2026.",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "490523H",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "5.5, 5.6",
+      "titulo": "Permiso sin sueldo de un profesor de Bellas Artes y contrato para sustituirle",
+      "categoria": "personal",
+      "resumen": "Se concede a un profesor de la Escuela Municipal de Bellas Artes un permiso sin sueldo del 1 de octubre de 2026 al 1 de enero de 2027, y se contrata a un sustituto de la bolsa de empleo de profesores de Bellas Artes.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1354884J, 1356071H",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "5.7",
+      "titulo": "Un mantenedor cubre las guardias de la Brigada de Obras por una baja",
+      "categoria": "personal",
+      "resumen": "Se asigna provisionalmente al mantenedor de la Brigada de Obras el servicio de guardias semanales, con su plus de penosidad, mientras dure la baja de un oficial.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1356953H",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "5.8",
+      "titulo": "Permiso de lactancia y vacaciones a una trabajadora social",
+      "categoria": "personal",
+      "resumen": "Se concede a una trabajadora social interina permiso de lactancia del 18 de diciembre de 2026 al 27 de enero de 2027 y 19 días de vacaciones a continuación.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1355335K",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "5.9",
+      "titulo": "Jubilación de una auxiliar administrativa tras 37 años",
+      "categoria": "personal",
+      "resumen": "Se toma razón de la jubilación anticipada y voluntaria, el 22 de octubre de 2026, de una auxiliar administrativa del Negociado de Obras y Catastro, y se le agradecen más de 37 años de servicio.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1355340R",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "5.10",
+      "titulo": "Exclusión de un aspirante de la bolsa de auxiliar inspector de obras",
+      "categoria": "personal",
+      "resumen": "Se excluye a un integrante de la bolsa de empleo subsidiaria de auxiliar inspector de obras porque renunció al nombramiento que se le ofreció sin causa justificada.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1017531N",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "6.1",
+      "titulo": "El contrato del programa de nóminas pasa a BL España Software por fusión",
+      "categoria": "contrato",
+      "resumen": "Se toma razón de que BL España Software, S.L.U. absorbe a Soluciones Avanzadas en Informática Aplicada (Savia) y sigue con el contrato de mantenimiento del programa de nóminas y de la relación de puestos de trabajo (C.SE.5/24), sin otros cambios.",
+      "entidades": [
+        {
+          "nombre": "BL España Software, S.L.U.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "Soluciones Avanzadas en Informática Aplicada, S.L.U.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "otro"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "927692M",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "6.2",
+      "titulo": "Se pide corregir el plan de mantenimiento del jardín vertical del Mercado Central",
+      "categoria": "contrato",
+      "resumen": "Se requiere a la constructora Acer Proyectos y Obras que corrija las deficiencias del plan de mantenimiento y garantía del jardín vertical del entorno del Mercado Central (C.O.7/24).",
+      "entidades": [
+        {
+          "nombre": "Acer Proyectos y Obras, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "otro"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "939349C",
+      "lugar": "Entorno del Mercado Central",
+      "interes": 2
+    },
+    {
+      "ref": "6.3",
+      "titulo": "Nueva fecha de fin de la obra de la Ermita de San Roque por el calor",
+      "categoria": "contrato",
+      "resumen": "Las obras de reparación de cerramientos y sacristía de la Ermita de San Roque (C.O.1/26) estuvieron paradas 51 días por las altas temperaturas; no se cuentan y la obra deberá acabar el 25 de noviembre de 2026 en lugar del 5 de octubre.",
+      "entidades": [
+        {
+          "nombre": "Construcciones y Reformas Epicuro 2021, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "otro"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1172913X",
+      "lugar": "Ermita de San Roque",
+      "interes": 2
+    },
+    {
+      "ref": "6.4",
+      "titulo": "Obra de renovación del alcantarillado de la calle Rambla",
+      "categoria": "contrato",
+      "resumen": "Contrato menor para reponer la red secundaria de saneamiento de la calle Rambla, entre la avenida Literato Azorín y la calle Vinaroz. Presupuesto de 47.579,28 euros; se adjudica por 46.887,50 euros con IVA.",
+      "entidades": [
+        {
+          "nombre": "Construcciones Martínez Sánchez e Hijo, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 46887.5,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1350799K",
+      "lugar": "Calle Rambla, entre avenida Literato Azorín y calle Vinaroz",
+      "interes": 2
+    },
+    {
+      "ref": "6.5",
+      "titulo": "Contrato de la Feria del Libro 2026",
+      "categoria": "contrato",
+      "resumen": "Contrato menor de servicios para celebrar la Feria del Libro 2026.",
+      "entidades": [
+        {
+          "nombre": "Palin Asociación Creadores y Artistas",
+          "cif": null,
+          "tipo": "asociacion",
+          "rol": "cobra"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 7840.01,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1351287N",
+      "lugar": null,
+      "interes": 2
+    },
+    {
+      "ref": "6.6",
+      "titulo": "Reparación de un rulo de la Brigada de Agricultura",
+      "categoria": "contrato",
+      "resumen": "Contrato menor para reparar un rulo de la Brigada de Agricultura.",
+      "entidades": [
+        {
+          "nombre": "Tajada Barrio, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 13603.96,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1354717C",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "7.1",
+      "titulo": "Terraza de verano para un kebab en la Plaza San Cayetano",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se autoriza a un particular una terraza de 44 m² del establecimiento «Turkish Taco Kebab y Pizzería» en la Plaza San Cayetano durante la temporada de verano (hasta el 31 de octubre).",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1358776P",
+      "lugar": "Plaza San Cayetano",
+      "interes": 1
+    },
+    {
+      "ref": "7.2, 7.4",
+      "titulo": "Puesto en el mercado e iluminación naranja de San Francisco por el Día de la Salud Mental",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se autoriza a AFEMY a poner un puesto en el mercado de la Plaza Mayor el 14 de octubre, con carpas, mesas y sillas municipales, y se acuerda iluminar de naranja la fachada de la Iglesia de San Francisco el 10 de octubre por el Día Mundial de la Salud Mental.",
+      "entidades": [
+        {
+          "nombre": "Asociación de Familiares y personas con Enfermedad Mental de Yecla (AFEMY)",
+          "cif": null,
+          "tipo": "asociacion",
+          "rol": "solicita"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1356067C, 1356009X",
+      "lugar": "Plaza Mayor; Iglesia de San Francisco",
+      "interes": 1
+    },
+    {
+      "ref": "7.3",
+      "titulo": "Mesas informativas de Vox Yecla en la Plaza de España",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se autoriza a Vox Yecla a poner mesas informativas en la Plaza de España el 24 de octubre y el 14 de noviembre; se le deniega la del 25 de noviembre porque la pedía en la Placeta de San Cayetano, fuera de los sitios permitidos a los partidos.",
+      "entidades": [
+        {
+          "nombre": "Vox Yecla",
+          "cif": null,
+          "tipo": "partido",
+          "rol": "solicita"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1357942F",
+      "lugar": "Plaza de España",
+      "interes": 1
+    },
+    {
+      "ref": "7.5",
+      "titulo": "Denegado un evento musical en la calle para inaugurar un café-bar",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se deniega a un particular el evento musical en la vía pública y la terraza para la inauguración del café-bar «La Sucursal», porque el local no tiene licencia de actividad ni la ha pedido, y por la normativa de ruidos.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "denegado",
+      "votacion": "unanimidad",
+      "expediente": "1357937Z",
+      "lugar": "Calle Infanta María Teresa",
+      "interes": 1
+    },
+    {
+      "ref": "8.1, 8.2",
+      "titulo": "Auditorio gratis para AFEMY: charla de salud mental infantil y su 25 aniversario",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se cede a AFEMY el Auditorio Municipal «Juan Miguel Benedito» el 29 de octubre para una charla sobre salud mental en la infancia y el 11 de noviembre para el acto de su 25 aniversario, con rebaja del 100% del precio público (120 euros cada uso).",
+      "entidades": [
+        {
+          "nombre": "Asociación de Familiares y personas con Enfermedad Mental de Yecla (AFEMY)",
+          "cif": null,
+          "tipo": "asociacion",
+          "rol": "solicita"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 240.0,
+      "importes": [
+        {
+          "concepto": "Rebaja del 100% del precio del Auditorio: charla del 29 de octubre",
+          "eur": 120.0,
+          "entidad": "Asociación de Familiares y personas con Enfermedad Mental de Yecla (AFEMY)"
+        },
+        {
+          "concepto": "Rebaja del 100% del precio del Auditorio: 25 aniversario, 11 de noviembre",
+          "eur": 120.0,
+          "entidad": "Asociación de Familiares y personas con Enfermedad Mental de Yecla (AFEMY)"
+        }
+      ],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1356234J, 1357309C",
+      "lugar": "Auditorio Municipal Juan Miguel Benedito",
+      "interes": 1
+    },
+    {
+      "ref": "8.3",
+      "titulo": "Salón de Plenos para la asamblea de la Asociación Yecla Siglo de Oro",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se autoriza a la Asociación Yecla Siglo de Oro a usar el Salón de Plenos el 15 de octubre para su asamblea general de socios.",
+      "entidades": [
+        {
+          "nombre": "Asociación Yecla Siglo de Oro",
+          "cif": null,
+          "tipo": "asociacion",
+          "rol": "solicita"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1359038D",
+      "lugar": "Casa Consistorial",
+      "interes": 1
+    },
+    {
+      "ref": "8.4, 8.6",
+      "titulo": "Sala del Centro de Emprendimiento para la asociación de afectados de cáncer",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se cede a AYAC la sala de reuniones del Centro de Emprendimiento para una charla sobre el cáncer de mama el 27 de octubre y para actividades físicas de sus usuarios los lunes y miércoles hasta el 14 de octubre.",
+      "entidades": [
+        {
+          "nombre": "Asociación de Yecla de afectados de Cáncer (AYAC)",
+          "cif": null,
+          "tipo": "asociacion",
+          "rol": "solicita"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1355456D, 1358962Y",
+      "lugar": "Centro de Emprendimiento, calle Arcipreste Esteban Díaz",
+      "interes": 1
+    },
+    {
+      "ref": "8.5",
+      "titulo": "Talleres gratuitos de ciberseguridad para pymes en el Centro de Emprendimiento",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se cede la sala del Centro de Emprendimiento a la Escuela Europea de Empresa para cinco talleres gratuitos de ciberseguridad para pymes (programa CIBERREG de la Fundación Integra Digital, con fondos europeos y regionales) en noviembre y diciembre.",
+      "entidades": [
+        {
+          "nombre": "DO Training 4 Future, S.L. (Escuela Europea de Empresa)",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "solicita"
+        },
+        {
+          "nombre": "Fundación Integra Digital",
+          "cif": null,
+          "tipo": "fundacion",
+          "rol": "organiza"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1355869C",
+      "lugar": "Centro de Emprendimiento, calle Arcipreste Esteban Díaz",
+      "interes": 1
+    },
+    {
+      "ref": "8.7",
+      "titulo": "Visita de un AMPA al Aula de la Naturaleza Coto Salinas",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se autoriza al AMPA del CEIP San José de Calasanz a usar el Aula de la Naturaleza «Coto Salinas» el 17 de octubre para actividades ambientales.",
+      "entidades": [
+        {
+          "nombre": "AMPA del CEIP San José de Calasanz",
+          "cif": null,
+          "tipo": "asociacion",
+          "rol": "solicita"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1356035H",
+      "lugar": "Aula de la Naturaleza Coto Salinas",
+      "interes": 1
+    },
+    {
+      "ref": "9",
+      "titulo": "Convocatoria de subvenciones para promoción de la cultura 2026 (10.000 €)",
+      "categoria": "subvencion_concedida",
+      "resumen": "Se aprueba la convocatoria de 2026 de ayudas a asociaciones y particulares para proyectos de promoción y difusión de la cultura, con 10.000 euros que se reparten según la puntuación (interés del proyecto, recursos propios y número de beneficiarios).",
+      "entidades": [
+        {
+          "nombre": "Concejalía de Cultura (Ayuntamiento de Yecla)",
+          "cif": null,
+          "tipo": "administracion",
+          "rol": "financia"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 10000.0,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1357546F",
+      "lugar": null,
+      "interes": 2
+    },
+    {
+      "ref": "10",
+      "titulo": "Convocatoria de subvenciones para fiestas populares 2026 (10.000 €)",
+      "categoria": "subvencion_concedida",
+      "resumen": "Se aprueba la convocatoria de 2026 de ayudas, hasta 10.000 euros, para proyectos de promoción y difusión de las fiestas populares.",
+      "entidades": [
+        {
+          "nombre": "Concejalía de Festejos (Ayuntamiento de Yecla)",
+          "cif": null,
+          "tipo": "administracion",
+          "rol": "financia"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 10000.0,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1293227Z",
+      "lugar": null,
+      "interes": 2
+    },
+    {
+      "ref": "11",
+      "titulo": "Se acepta la ayuda regional de 13.380 € para prevención de adicciones",
+      "categoria": "subvencion_recibida",
+      "resumen": "Como la Comunidad Autónoma tiene el presupuesto prorrogado, la ayuda nominativa de 13.380 euros para el plan de prevención de adicciones se tramita por concesión directa; el Ayuntamiento la acepta por anticipado.",
+      "entidades": [
+        {
+          "nombre": "Consejería de Salud (CARM)",
+          "cif": null,
+          "tipo": "administracion",
+          "rol": "financia"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 13380.0,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1297347X",
+      "lugar": null,
+      "interes": 2
+    },
+    {
+      "ref": "12",
+      "titulo": "Mural escultórico del proyecto A-Park Art en el parking de la calle Arco del Niño",
+      "categoria": "servicios_actividades",
+      "resumen": "Se aprueba instalar un mural escultórico, del proyecto A-Park Art de la Escuela Municipal de Bellas Artes, en la pared del parking público junto a la calle Arco del Niño, con el visto bueno de los propietarios afectados.",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1309387T",
+      "lugar": "Parking público junto a la calle Arco del Niño",
+      "interes": 1
+    },
+    {
+      "ref": "13",
+      "titulo": "Programa de Deporte Escolar 2026/2027",
+      "categoria": "servicios_actividades",
+      "resumen": "Se aprueba el programa de Deporte Escolar, Escuelas Escolares y Jornadas de la temporada 2026/2027; cada gasto se aprobará aparte.",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1325570W",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "14",
+      "titulo": "Campaña de reforestación 2026 en Medianiles de los Pajonares con ANIDA",
+      "categoria": "medio_ambiente",
+      "resumen": "Se aprueba la campaña municipal de reforestación de octubre de 2026, con plantación de flora autóctona en el monte público «Medianiles de los Pajonares», junto a la asociación naturalista ANIDA.",
+      "entidades": [
+        {
+          "nombre": "Asociación Naturalista para la Investigación y Defensa del Altiplano (ANIDA)",
+          "cif": null,
+          "tipo": "asociacion",
+          "rol": "colabora"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1357656J",
+      "lugar": "Monte público Medianiles de los Pajonares",
+      "interes": 1
+    },
+    {
+      "ref": "15",
+      "titulo": "Reparto de pólvora en el polideportivo por la visita de la Virgen de la Fuensanta",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se autoriza a la Asociación de Mayordomos de la Purísima a usar el Complejo Polideportivo Juan Palao el 16 de octubre para repartir la pólvora de los actos por la visita extraordinaria a Yecla de la Virgen de la Fuensanta, patrona de Murcia.",
+      "entidades": [
+        {
+          "nombre": "Asociación de Mayordomos de la Purísima Concepción",
+          "cif": null,
+          "tipo": "asociacion",
+          "rol": "solicita"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1327674R",
+      "lugar": "Complejo Polideportivo Juan Palao",
+      "interes": 1
+    },
+    {
+      "ref": "16",
+      "titulo": "Protección acústica y visual pedida por AMPY en la calle Cayetano de Mergelina: aplazado",
+      "categoria": "via_publica_eventos",
+      "resumen": "La petición de la asociación AMPY de instalar elementos de protección acústica y visual en la calle Cayetano de Mergelina queda sobre la mesa para más estudio.",
+      "entidades": [
+        {
+          "nombre": "Asociación de Personas con Discapacidad Intelectual de Yecla (AMPY)",
+          "cif": null,
+          "tipo": "asociacion",
+          "rol": "solicita"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aplazado",
+      "votacion": "unanimidad",
+      "expediente": "1248970F",
+      "lugar": "Calle Cayetano de Mergelina",
+      "interes": 1
+    },
+    {
+      "ref": "17",
+      "titulo": "Denegada agua y alcantarillado para una vivienda en suelo no urbanizable de Raspay",
+      "categoria": "servicios_actividades",
+      "resumen": "Se deniega a un particular la conexión de agua potable y alcantarillado para una vivienda en suelo no urbanizable en Raspay: no hay red a menos de 50 metros según Aqualia y el alcantarillado no es viable; tendría que usar fosa séptica.",
+      "entidades": [
+        {
+          "nombre": "FCC Aqualia, S.A.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "informa"
+        }
+      ],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "denegado",
+      "votacion": "unanimidad",
+      "expediente": "1356066A",
+      "lugar": "Raspay",
+      "interes": 1
+    },
+    {
+      "ref": "18",
+      "titulo": "Felicitación al nuevo presidente de la Federación de Triatlón de la Región de Murcia",
+      "categoria": "organizacion",
+      "resumen": "La Junta felicita a un vecino, entrenador y triatleta, por su elección como presidente de la Federación de Triatlón de la Región de Murcia el 26 de septiembre.",
+      "entidades": [
+        {
+          "nombre": "Federación de Triatlón de la Región de Murcia",
+          "cif": null,
+          "tipo": "club",
+          "rol": "otro"
+        }
+      ],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1356095Q",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "19.1",
+      "titulo": "Horario de las limpiadoras de la Casa Consistorial: aplazado",
+      "categoria": "personal",
+      "resumen": "La petición de cambiar el horario de las limpiadoras de la Casa Consistorial queda sobre la mesa (asunto urgente).",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aplazado",
+      "votacion": "unanimidad",
+      "expediente": "1354908R",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "19.2",
+      "titulo": "El control de plagas, mosquitos y legionela sigue mientras llega el nuevo contrato",
+      "categoria": "contrato",
+      "resumen": "El contrato de control de plagas urbanas, mosquitos y prevención de legionela (C.SE.7/22) acaba el 14 de octubre sin nuevo contrato adjudicado; por salud pública, Lokímica y Grupo Amiab deberán seguir prestándolo en las mismas condiciones hasta que empiece el nuevo.",
+      "entidades": [
+        {
+          "nombre": "Lokímica, S.A.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "Grupo Amiab Servicios Higiénicos Sanitarios, S.L.U.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "621567N",
+      "lugar": null,
+      "interes": 2
+    },
+    {
+      "ref": "19.3",
+      "titulo": "Reasfaltado del camino rural CRA-19 de la Boca del Cántaro",
+      "categoria": "contrato",
+      "resumen": "Contrato menor para reasfaltar un tramo del camino rural CRA-19 de la Boca del Cántaro. Presupuesto de 20.033,96 euros; se adjudica por 18.585,60 euros con IVA.",
+      "entidades": [
+        {
+          "nombre": "Asfaltos y Construcciones Aitana, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 18585.6,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1354715Z",
+      "lugar": "Camino rural CRA-19, Boca del Cántaro",
+      "interes": 2
+    },
+    {
+      "ref": "19.4",
+      "titulo": "Se piden 35.271 € a la Comunidad Autónoma para dinamizar el comercio local",
+      "categoria": "subvencion_recibida",
+      "resumen": "Se aprueban dos proyectos y se pide para ellos la ayuda de concesión directa prevista por la Comunidad Autónoma: «Yeclanea 2026» de promoción del comercio local (32.271 €) y la difusión de la Feria Outlet de Yecla 2027 (3.000 €).",
+      "entidades": [
+        {
+          "nombre": "Consejería de Economía, Hacienda y Empresa (CARM)",
+          "cif": null,
+          "tipo": "administracion",
+          "rol": "financia"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 35271.0,
+      "importes": [
+        {
+          "concepto": "Proyecto de promoción, dinamización y reactivación del comercio local «Yeclanea 2026»",
+          "eur": 32271.0,
+          "entidad": "Consejería de Economía, Hacienda y Empresa (CARM)"
+        },
+        {
+          "concepto": "Plan de Difusión Feria Outlet de Yecla 2027",
+          "eur": 3000.0,
+          "entidad": "Consejería de Economía, Hacienda y Empresa (CARM)"
+        }
+      ],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1361008P",
+      "lugar": null,
+      "interes": 2
+    },
+    {
+      "ref": "19.5",
+      "titulo": "Fiesta juvenil de Halloween en el Edificio Bioclimático",
+      "categoria": "servicios_actividades",
+      "resumen": "Se aprueba la actividad juvenil «Halloween 2026: The Black Mansion» el 31 de octubre en el Edificio Bioclimático, con un presupuesto de 6.529,96 euros.",
+      "entidades": [
+        {
+          "nombre": "Concejalía de Juventud (Ayuntamiento de Yecla)",
+          "cif": null,
+          "tipo": "administracion",
+          "rol": "organiza"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 6529.96,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1358536F",
+      "lugar": "Edificio Bioclimático",
+      "interes": 1
+    }
+  ]
+}

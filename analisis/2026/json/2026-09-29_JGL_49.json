@@ -1,0 +1,766 @@
+{
+  "doc": "2026-09-29_JGL_49",
+  "organo": "JGL",
+  "sesion": 49,
+  "fecha": "2026-09-29",
+  "tipo_sesion": "ordinaria",
+  "paginas": 27,
+  "resumen": "Se pagan casi 690.000 euros en facturas de servicios (sobre todo la recogida de basura y limpieza viaria, 365.315 euros) y unos 307.000 euros en certificaciones de obra, entre ellas dos del edificio de Cazadores y la final de la Iglesia de la Asunción. Se abre expediente de penalidades a la constructora de la Iglesia de la Asunción por 32 días de retraso. Se aceptan 70.836 euros de la Comunidad Autónoma para apoyo a la familia e infancia, se organiza la Feria del Libro y se abre la consulta pública para una ordenanza de los Mercados de Abastos.",
+  "puntos": [
+    {
+      "ref": "1",
+      "titulo": "Aprobación de las actas de las sesiones del 22 y 25 de septiembre",
+      "categoria": "organizacion",
+      "resumen": "Se aprueban por unanimidad las actas de las sesiones anteriores.",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": null,
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "2",
+      "titulo": "Comunicaciones: pólvora para arcabuces, cantera Rodafuerte II y anticipo del SEF",
+      "categoria": "informacion",
+      "resumen": "Se da cuenta de un oficio de la Delegación del Gobierno sobre el consumo de pólvora negra para arcabuces, de la autorización arqueológica de Patrimonio Cultural al proyecto de prórroga de la concesión minera 'Rodafuerte II' y del pago de un anticipo de una subvención de formación del Servicio Regional de Empleo y Formación.",
+      "entidades": [
+        {
+          "nombre": "Delegación del Gobierno en Murcia",
+          "cif": null,
+          "tipo": "administracion",
+          "rol": "informa"
+        },
+        {
+          "nombre": "Dirección General de Patrimonio Cultural (CARM)",
+          "cif": null,
+          "tipo": "administracion",
+          "rol": "autoriza"
+        },
+        {
+          "nombre": "Servicio Regional de Empleo y Formación (SEF)",
+          "cif": null,
+          "tipo": "administracion",
+          "rol": "financia"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "informado",
+      "votacion": null,
+      "expediente": "1355846W",
+      "lugar": "Rodafuerte II",
+      "interes": 1
+    },
+    {
+      "ref": "3.1",
+      "titulo": "Pago de facturas: basura y limpieza viaria, jardines, deportes y Feria",
+      "categoria": "pago_factura",
+      "resumen": "Se aprueba el pago de facturas de servicios municipales: recogida de basura y limpieza viaria y mantenimiento de jardines de agosto, instalaciones deportivas, actividades deportivas y socorrismo de mayo a agosto, aseos e infraestructura de la Feria de Septiembre, una obra de teatro, un informe pericial sobre el Campo de Fútbol nº 2 y la vigilancia del Centro de Ocio de Los Rosales.",
+      "entidades": [
+        {
+          "nombre": "Actúa, Servicios y Medio Ambiente, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "Vectoris S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "Podium Gestión Integral, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "Gestión y Producción Bakty, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "Calderón & Asociados Ingeniería Medioambiental, S.L.P.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "Camión Toilet, S.L.U.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "Invemat Levante, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "Selec Global Security, S.A.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 689926.28,
+      "importes": [
+        {
+          "concepto": "Mantenimiento, limpieza y atención de las instalaciones deportivas municipales, agosto 2026 (Expte. 509033Q)",
+          "eur": 75695.52,
+          "entidad": "Vectoris S.L."
+        },
+        {
+          "concepto": "Recogida de residuos sólidos urbanos, recogida selectiva y limpieza viaria, agosto 2026 (Expte. 712712D)",
+          "eur": 365314.87,
+          "entidad": "Actúa, Servicios y Medio Ambiente, S.L."
+        },
+        {
+          "concepto": "Mantenimiento de jardines y zonas verdes, agosto 2026 (Expte. 777199T)",
+          "eur": 66900.71,
+          "entidad": "Actúa, Servicios y Medio Ambiente, S.L."
+        },
+        {
+          "concepto": "Actividades deportivas y socorrismo, mayo 2026 (Expte. 941685X)",
+          "eur": 31047.17,
+          "entidad": "Podium Gestión Integral, S.L."
+        },
+        {
+          "concepto": "Actividades deportivas y socorrismo, junio 2026 (Expte. 941685X)",
+          "eur": 30193.82,
+          "entidad": "Podium Gestión Integral, S.L."
+        },
+        {
+          "concepto": "Actividades deportivas y socorrismo, julio 2026 (Expte. 941685X)",
+          "eur": 18376.54,
+          "entidad": "Podium Gestión Integral, S.L."
+        },
+        {
+          "concepto": "Actividades deportivas y socorrismo, agosto 2026 (Expte. 941685X)",
+          "eur": 13327.92,
+          "entidad": "Podium Gestión Integral, S.L."
+        },
+        {
+          "concepto": "Representación de la obra 'Volar con los pies en el suelo' (El Brujo) en el Teatro Concha Segura, 21 de febrero de 2026 (Expte. 1229909H)",
+          "eur": 7865.0,
+          "entidad": "Gestión y Producción Bakty, S.L."
+        },
+        {
+          "concepto": "Asistencia técnica y pericial sobre el Campo de Fútbol nº 2 del Complejo Juan Palao Azorín, informe ref. 15/26 (Expte. 1238272Y)",
+          "eur": 14822.5,
+          "entidad": "Calderón & Asociados Ingeniería Medioambiental, S.L.P."
+        },
+        {
+          "concepto": "Semirremolque tráiler de aseos para la Feria de Septiembre 2026 (Expte. 1293097T)",
+          "eur": 26716.8,
+          "entidad": "Camión Toilet, S.L.U."
+        },
+        {
+          "concepto": "Servicios y suministros de infraestructura para la Feria de Septiembre 2026 (Expte. 1293097T)",
+          "eur": 31278.5,
+          "entidad": "Invemat Levante, S.L."
+        },
+        {
+          "concepto": "Vigilancia y seguridad del Centro de Ocio de Los Rosales, verano 2026 (Expte. 1308650W)",
+          "eur": 8386.93,
+          "entidad": "Selec Global Security, S.A."
+        }
+      ],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "509033Q, 712712D, 777199T, 941685X, 1229909H, 1238272Y, 1293097T, 1308650W",
+      "lugar": null,
+      "interes": 3
+    },
+    {
+      "ref": "3.2",
+      "titulo": "Certificaciones de obra: edificio de Cazadores, Iglesia de la Asunción y CEIP Giner",
+      "categoria": "pago_factura",
+      "resumen": "Se aprueban las certificaciones nº 13 y 14 de la rehabilitación del edificio de Cazadores como centro de ocio, cultura y promoción económica (fondos Next Generation EU), la certificación final de la rehabilitación de la Iglesia de la Asunción como centro de visitantes (financiada por el ITREM con fondos europeos) y la última de la reforma del colegio Giner de los Ríos.",
+      "entidades": [
+        {
+          "nombre": "U.T.E. Edificio de Cazadores",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "Zima Desarrollos Integrales, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "Construcciones Molina Yago 2000 S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        },
+        {
+          "nombre": "Instituto de Turismo de la Región de Murcia (ITREM)",
+          "cif": null,
+          "tipo": "administracion",
+          "rol": "financia"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 306681.18,
+      "importes": [
+        {
+          "concepto": "Certificación nº 13, rehabilitación del edificio de Cazadores (PIREP Local, C.O. 3/25)",
+          "eur": 80410.67,
+          "entidad": "U.T.E. Edificio de Cazadores"
+        },
+        {
+          "concepto": "Certificación nº 14, rehabilitación del edificio de Cazadores (PIREP Local, C.O. 3/25)",
+          "eur": 119527.53,
+          "entidad": "U.T.E. Edificio de Cazadores"
+        },
+        {
+          "concepto": "Certificación final, rehabilitación de la Iglesia de la Asunción como centro de visitantes (C.O. 7/25)",
+          "eur": 98573.24,
+          "entidad": "Zima Desarrollos Integrales, S.L."
+        },
+        {
+          "concepto": "Certificación nº 2 y última, acondicionamiento y reforma del CEIP Giner de los Ríos",
+          "eur": 8169.74,
+          "entidad": "Construcciones Molina Yago 2000 S.L."
+        }
+      ],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1076617C, 1093901H, 1278704D",
+      "lugar": "Edificio de Cazadores; Iglesia de la Asunción; CEIP Giner de los Ríos",
+      "interes": 3
+    },
+    {
+      "ref": "4.1",
+      "titulo": "Nombramiento de un abogado interino: se deja sobre la mesa",
+      "categoria": "personal",
+      "resumen": "Se deja el asunto sobre la mesa. Se aprueba más tarde en la misma sesión, como cuestión urgente (punto 10.3).",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aplazado",
+      "votacion": "unanimidad",
+      "expediente": "1352568R",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "4.2",
+      "titulo": "Ayuda mensual a una trabajadora municipal por hijo con discapacidad",
+      "categoria": "personal",
+      "resumen": "Se concede a una trabajadora municipal la ayuda por hijo con discapacidad del Convenio Colectivo del personal laboral, de 169,79 euros al mes; cada año deberá acreditar las prestaciones de otras administraciones.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": 169.79,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1349565X",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "4.3",
+      "titulo": "Jubilación parcial anticipada de una trabajadora social municipal",
+      "categoria": "personal",
+      "resumen": "Una trabajadora social de la plantilla pide la jubilación parcial anticipada, ahora posible por un real decreto-ley de 2026. Deberá comunicar la fecha, y la jubilación queda condicionada a que haya una bolsa de empleo de trabajador social para contratar a quien la sustituya.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1206229T",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "4.4",
+      "titulo": "Anticipo de nómina a un agente de la Policía Local",
+      "categoria": "personal",
+      "resumen": "Se concede a un agente de la Policía Local un anticipo de 5.300 euros de su sueldo, que devolverá en la forma reglamentaria.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": 5300.0,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1354889Q",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "4.5-4.7",
+      "titulo": "Viajes de trabajo de personal de Servicios Sociales, Urbanismo y Policía Local",
+      "categoria": "personal",
+      "resumen": "Se autorizan, con gastos de viaje a cargo del Ayuntamiento, la participación de la psicóloga de Servicios Sociales en la revisión de un instrumento regional de valoración de la desprotección infantil (Murcia, octubre-noviembre), la asistencia de la directora de Servicios Sociales a una reunión de directores de la CARM y la del jefe de Urbanismo y el jefe de la Policía Local al congreso de la Red de Ciudades que Caminan en Vitoria-Gasteiz.",
+      "entidades": [
+        {
+          "nombre": "Dirección General de Familias, Infancia y Conciliación (CARM)",
+          "cif": null,
+          "tipo": "administracion",
+          "rol": "organiza"
+        },
+        {
+          "nombre": "Red de Ciudades que Caminan",
+          "cif": null,
+          "tipo": "asociacion",
+          "rol": "organiza"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1345461X, 1352666D, 1353357N",
+      "lugar": "Murcia; Vitoria-Gasteiz",
+      "interes": 1
+    },
+    {
+      "ref": "5",
+      "titulo": "Penalidades a la constructora de la Iglesia de la Asunción por 32 días de retraso",
+      "categoria": "contrato",
+      "resumen": "Se abre expediente para penalizar a Zima Desarrollos Integrales por terminar la rehabilitación de la Iglesia de la Asunción con 32 días de retraso (del 30 de mayo al 30 de junio de 2026), a razón de 609,57 euros por día. La empresa tiene 5 días para alegar y se le advierte de que deberá responder si se pierde la subvención europea.",
+      "entidades": [
+        {
+          "nombre": "Zima Desarrollos Integrales, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "sancionada"
+        },
+        {
+          "nombre": "Rocamora Diseño y Arquitectura, S.L.P.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "dirección facultativa"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1093901H (C.O.7/25)",
+      "lugar": "Iglesia de la Asunción",
+      "interes": 3
+    },
+    {
+      "ref": "6.1",
+      "titulo": "Nueva plaza de aparcamiento para personas con discapacidad en la calle San Felipe",
+      "categoria": "via_publica_eventos",
+      "resumen": "A petición de ADFY, se habilita una nueva plaza de estacionamiento reservada a personas con discapacidad en la calle San Felipe, con informe favorable de la Policía Local.",
+      "entidades": [
+        {
+          "nombre": "Asociación de Personas con Discapacidad Física, Orgánica y Sensorial de Yecla (ADFY)",
+          "cif": null,
+          "tipo": "asociacion",
+          "rol": "solicita"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1349811N",
+      "lugar": "Calle San Felipe",
+      "interes": 1
+    },
+    {
+      "ref": "6.2",
+      "titulo": "Denegado el corte de la calle Concepción para una presentación de vinos en un bar",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se deniega a la titular del bar El Ventorrillo cortar la calle Concepción el 1 de octubre para una presentación de vinos, porque la Policía Local no autoriza cortes de calle para eventos privados; se le recomienda usar su terraza de verano.",
+      "entidades": [
+        {
+          "nombre": "Bar El Ventorrillo",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "solicita"
+        }
+      ],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "denegado",
+      "votacion": "unanimidad",
+      "expediente": "1345257N",
+      "lugar": "Calle Concepción",
+      "interes": 1
+    },
+    {
+      "ref": "7.1-7.3",
+      "titulo": "Teatro Concha Segura y Auditorio gratis para AYAC, ARY y el Centro de Estudios Locales",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se cede gratis el Teatro Concha Segura a AYAC (gala benéfica, 13 de noviembre) y a ARY (gala del Día Internacional Sin Alcohol, 29 de noviembre), con una rebaja del 100 % del precio público (1.800 euros cada una), y el Auditorio Juan Miguel Benedito al Centro de Estudios Locales para sus Jornadas Culturales de Otoño (rebaja de 120 euros).",
+      "entidades": [
+        {
+          "nombre": "Asociación de Yecla de Afectados de Cáncer (AYAC)",
+          "cif": null,
+          "tipo": "asociacion",
+          "rol": "beneficiaria"
+        },
+        {
+          "nombre": "Asociación para la Rehabilitación de problemas con el Alcohol, las Drogas y otras conductas adictivas (ARY)",
+          "cif": null,
+          "tipo": "asociacion",
+          "rol": "beneficiaria"
+        },
+        {
+          "nombre": "Centro de Estudios Locales de Yecla y Norte de Murcia",
+          "cif": null,
+          "tipo": "asociacion",
+          "rol": "beneficiaria"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 3720.0,
+      "importes": [
+        {
+          "concepto": "Rebaja del 100 % del precio público del Teatro Concha Segura, gala benéfica (13-11-2026)",
+          "eur": 1800.0,
+          "entidad": "Asociación de Yecla de Afectados de Cáncer (AYAC)"
+        },
+        {
+          "concepto": "Rebaja del 100 % del precio público del Teatro Concha Segura, gala del Día Internacional Sin Alcohol (29-11-2026)",
+          "eur": 1800.0,
+          "entidad": "Asociación para la Rehabilitación de problemas con el Alcohol, las Drogas y otras conductas adictivas (ARY)"
+        },
+        {
+          "concepto": "Rebaja del 100 % del precio público del Auditorio Municipal, Jornadas Culturales de Otoño 2026",
+          "eur": 120.0,
+          "entidad": "Centro de Estudios Locales de Yecla y Norte de Murcia"
+        }
+      ],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1350774A, 1351295Z, 1351989N",
+      "lugar": "Teatro Concha Segura; Auditorio Municipal Juan Miguel Benedito",
+      "interes": 2
+    },
+    {
+      "ref": "7.4",
+      "titulo": "Auditorio para una conferencia de la Escuadra El Castillo sobre la Inmaculada",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se autoriza a la Escuadra El Castillo, III del Bastón, a usar el Auditorio Municipal el 29 de noviembre para una conferencia sobre la Inmaculada Concepción, previo pago del precio público de 120 euros.",
+      "entidades": [
+        {
+          "nombre": "Escuadra El Castillo, III del Bastón",
+          "cif": null,
+          "tipo": "asociacion",
+          "rol": "solicita"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1352943N",
+      "lugar": "Auditorio Municipal Juan Miguel Benedito",
+      "interes": 1
+    },
+    {
+      "ref": "7.5",
+      "titulo": "Rampa de la Iglesia de San Francisco para una exposición de la Parroquia del Niño Jesús",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se autoriza a la Parroquia del Niño Jesús a usar la rampa de la Iglesia de San Francisco del 1 al 25 de octubre para una exposición de retratos de santos a carboncillo titulada 'Hasta el cielo'; la parroquia se encarga de la vigilancia.",
+      "entidades": [
+        {
+          "nombre": "Parroquia del Niño Jesús de Yecla",
+          "cif": null,
+          "tipo": "entidad_religiosa",
+          "rol": "solicita"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1355664R",
+      "lugar": "Iglesia de San Francisco",
+      "interes": 1
+    },
+    {
+      "ref": "7.6",
+      "titulo": "Salas del Edificio Bioclimático para el IES Castillo Puche durante el curso",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se autoriza al IES José Luis Castillo Puche a usar salas y el salón de actos del Edificio Bioclimático por las mañanas, de septiembre de 2026 a junio de 2027, para clases de un ciclo formativo de grado superior.",
+      "entidades": [
+        {
+          "nombre": "IES José Luis Castillo Puche",
+          "cif": null,
+          "tipo": "colegio",
+          "rol": "solicita"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1347870R",
+      "lugar": "Edificio Bioclimático",
+      "interes": 1
+    },
+    {
+      "ref": "8",
+      "titulo": "Feria del Libro de Yecla 2026 en la Plaza de San Cayetano",
+      "categoria": "servicios_actividades",
+      "resumen": "La Concejalía de Cultura organiza la Feria del Libro los días 2, 3 y 4 de octubre en la Plaza de San Cayetano, con casetas en la vía pública y vigilancia nocturna, y un presupuesto de gastos de 7.840,01 euros.",
+      "entidades": [
+        {
+          "nombre": "Concejalía de Cultura (Ayuntamiento de Yecla)",
+          "cif": null,
+          "tipo": "administracion",
+          "rol": "organiza"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 7840.01,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1351287N",
+      "lugar": "Plaza de San Cayetano",
+      "interes": 2
+    },
+    {
+      "ref": "9.1-9.3",
+      "titulo": "Tres tarjetas de residente en zona azul",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se reconoce a tres vecinos la condición de residente en zona azul hasta el 31 de diciembre de 2026, con informe favorable de la Policía Local.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1353634Y, 1353640F, 1354907Q",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "9.4",
+      "titulo": "Denegada una tarjeta de residente en zona azul",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se deniega a una vecina la tarjeta de residente en zona azul porque su coche no consta en el mismo domicilio en el que está empadronada.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "denegado",
+      "votacion": "unanimidad",
+      "expediente": "1353637C",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "10.1",
+      "titulo": "Certificación final del Centro de Enoturismo Casa de los Arcos",
+      "categoria": "pago_factura",
+      "resumen": "Como asunto urgente, se aprueba la certificación final de la obra del Centro Enoturístico y de eficiencia energética de la Casa de los Arcos, dentro del Plan de Sostenibilidad Turística 'Yecla es+' (fondos Next Generation EU).",
+      "entidades": [
+        {
+          "nombre": "Ibérica de Infraestructuras y Servicios Ambientales, S.L.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 4275.85,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1122691T (C.O.8/25)",
+      "lugar": "Casa de los Arcos",
+      "interes": 2
+    },
+    {
+      "ref": "10.2",
+      "titulo": "Bolsa de empleo transitoria de abogado",
+      "categoria": "personal",
+      "resumen": "Se crea una bolsa de empleo transitoria de abogado con los candidatos enviados por el SEF, ordenados por la puntuación de sus méritos, hasta que se apruebe la bolsa definitiva por concurso-oposición.",
+      "entidades": [
+        {
+          "nombre": "Servicio Regional de Empleo y Formación (SEF)",
+          "cif": null,
+          "tipo": "administracion",
+          "rol": "otro"
+        }
+      ],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1346457E",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "10.3",
+      "titulo": "Abogado interino para Servicios Sociales y la OMIC hasta fin de año",
+      "categoria": "personal",
+      "resumen": "Se nombra un abogado interino de la bolsa, del 1 de octubre al 31 de diciembre de 2026, para Servicios Sociales de Atención Primaria (17,5 horas) y la Oficina del Consumidor (5 horas), pagado con subvenciones de la Comunidad Autónoma (la de Atención Primaria de 2026 es de 485.007 euros).",
+      "entidades": [
+        {
+          "nombre": "Consejería de Política Social, Familias e Igualdad (CARM)",
+          "cif": null,
+          "tipo": "administracion",
+          "rol": "financia"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1352568R",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "10.4",
+      "titulo": "Auxiliar administrativo interino para sustituir una baja en el Gabinete de Comunicación",
+      "categoria": "personal",
+      "resumen": "Se nombra un auxiliar administrativo interino de la bolsa de empleo para sustituir a una trabajadora del Gabinete Municipal de Comunicación hasta que se reincorpore.",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1355711H",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "10.5",
+      "titulo": "Horario flexible para el personal del Gabinete de Comunicación",
+      "categoria": "personal",
+      "resumen": "Se concede horario flexible de lunes a viernes a dos periodistas temporales del Gabinete Municipal de Comunicación y se les retira el complemento de productividad por prolongación de jornada.",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1355683T",
+      "lugar": null,
+      "interes": 1
+    },
+    {
+      "ref": "10.6",
+      "titulo": "Contrato del II Festival de Cortometraje juvenil de temática social",
+      "categoria": "contrato",
+      "resumen": "Contrato menor de servicios para el II Festival de Cortometraje Yecla de temática social para jóvenes, en octubre de 2026 (Concejalía de Juventud).",
+      "entidades": [
+        {
+          "nombre": "Patio de Luces Producciones S.C.",
+          "cif": null,
+          "tipo": "empresa",
+          "rol": "cobra"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 17908.0,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1354112M",
+      "lugar": null,
+      "interes": 2
+    },
+    {
+      "ref": "10.7",
+      "titulo": "Consulta pública para una ordenanza de los Mercados de Abastos",
+      "categoria": "normativa",
+      "resumen": "Antes de redactar una ordenanza que regule el uso y funcionamiento de los Mercados Municipales de Abastos (Central y San Cayetano), se abre una consulta pública de veinte días en la web municipal para que vecinos y entidades hagan propuestas.",
+      "entidades": [],
+      "hay_particulares": false,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1356205T",
+      "lugar": "Mercado Central; Mercado de San Cayetano",
+      "interes": 2
+    },
+    {
+      "ref": "10.8",
+      "titulo": "La Comunidad Autónoma da 70.836 euros para apoyo a la familia e infancia",
+      "categoria": "subvencion_recibida",
+      "resumen": "Se acepta la subvención directa de la Comunidad Autónoma (Decreto 168/2026) para actuaciones de apoyo a la familia e infancia en 2026.",
+      "entidades": [
+        {
+          "nombre": "Consejería de Política Social, Familias e Igualdad (CARM)",
+          "cif": null,
+          "tipo": "administracion",
+          "rol": "financia"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 70836.08,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1313683K",
+      "lugar": null,
+      "interes": 2
+    },
+    {
+      "ref": "10.9",
+      "titulo": "Carrera y Marcha Solidaria de AYAC el 4 de octubre",
+      "categoria": "via_publica_eventos",
+      "resumen": "Se autoriza a AYAC a organizar su Carrera y Marcha Solidaria, no competitiva, con salida y llegada en el Parque de la Constitución, y el Ayuntamiento colabora con personal y medios; sus gastos municipales ascienden a 836,57 euros, que se tramitan aparte.",
+      "entidades": [
+        {
+          "nombre": "Asociación de Yecla de Afectados por el Cáncer (AYAC)",
+          "cif": null,
+          "tipo": "asociacion",
+          "rol": "solicita"
+        }
+      ],
+      "hay_particulares": false,
+      "importe_eur": 836.57,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1323198A",
+      "lugar": "Parque de la Constitución",
+      "interes": 1
+    },
+    {
+      "ref": "10.10",
+      "titulo": "Condolencias por el fallecimiento de una persona destacada de la vida local",
+      "categoria": "otros",
+      "resumen": "La Junta expresa sus condolencias a la familia de un vecino fallecido el 24 de septiembre, muy vinculado a la Semana Santa, a la vida asociativa y cultural de Yecla y a Cáritas.",
+      "entidades": [],
+      "hay_particulares": true,
+      "importe_eur": null,
+      "importes": [],
+      "resultado": "aprobado",
+      "votacion": "unanimidad",
+      "expediente": "1355605K",
+      "lugar": null,
+      "interes": 1
+    }
+  ]
+}

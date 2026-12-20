@@ -1,0 +1,48 @@
+{
+  "_nota": "Lo propio del municipio. Para usar el proyecto en otro, se cambia este fichero (y, si «generico» no entiende la web de su ayuntamiento, se escribe un lector en src/actas/readers/). Lo leen el código, la web y el vídeo. Las claves que empiezan por «_» son notas.",
+  "municipio": "Yecla",
+  "web_ayuntamiento": "https://yecla.es/",
+  "actas_por_año": {
+    "_nota": "Páginas con las actas de cada año: {año} se cambia por el año (sin {año}, una sola página con todos). Puede faltar la Junta de Gobierno o el Pleno, no los dos. primer_año: el primero con actas en la web. lector: el que entiende esas páginas, de src/actas/readers/ («generico» lee los PDF enlazados y saca la fecha y el número de su texto o su nombre; «yecla», la web de yecla.es) o un módulo de Python propio («mi_paquete.lector»).",
+    "lector": "yecla",
+    "junta_de_gobierno": "https://yecla.es/{año}-actas-jgl/",
+    "pleno": "https://yecla.es/sesiones-pleno-del-ayuntamiento-{año}/",
+    "primer_año": 2017
+  },
+  "presupuesto": {
+    "_nota": "datos: portal con el presupuesto y su ejecución en JSON (uv run actas presupuesto); pagina: la del Ayuntamiento con los PDF oficiales.",
+    "datos": "https://yecla.conmisimpuestos.com/",
+    "pagina": "https://yecla.es/area-juridica-y-economica/presupuestos-municipales/"
+  },
+  "ejemplo_acta_no_publicada": "la del Pleno nº 1 de 2026",
+  "organismos_regionales": ["CARM", "Instituto Murciano", "Servicio Murciano", "IMAS", "SEF", "ITREM"],
+  "lugares": ["Murcia", "Villena"],
+  "_lugares": "Lugares, además del municipio, que dan nombre a comercios y empresas («Muebles Villena»): así no se toman por el apellido de un particular en los contratos menores.",
+  "contratos_menores": {
+    "_nota": "Opcional (uv run actas contratos). Cada órgano del Ayuntamiento con el nombre exacto que le da la Plataforma de Contratación del Sector Público. La clave va en las direcciones de la web y «nombre» es lo que se lee.",
+    "organos": {
+      "alcaldia": {"plataforma": "Alcaldía del Ayuntamiento de Yecla", "nombre": "Alcaldía"},
+      "junta-de-gobierno": {"plataforma": "Junta de Gobierno del Ayuntamiento de Yecla", "nombre": "Junta de Gobierno"}
+    }
+  },
+  "legislaturas": {
+    "_nota": "Grupos y concejales de cada legislatura, en el orden en que se muestran (de más a menos concejales). La actual es la última que ha empezado.",
+    "2019-2023": {"inicio": "2019-06-15", "grupos": {"PP": 12, "PSOE": 5, "Cs": 2, "IU-Verdes": 2}},
+    "2023-2027": {"inicio": "2023-06-17", "grupos": {"PP": 9, "PSOE": 7, "Vox": 3, "IU-Verdes": 2}}
+  },
+  "colores_grupos": {
+    "_nota": "Del logotipo de cada partido en su web o, si no se puede leer, de Wikipedia. IU-Verdes va más oscuro que el rojo de IU (#df0022), que se confundía con el del PSOE.",
+    "PP": "#21599e",
+    "PSOE": "#ff0000",
+    "Vox": "#63be21",
+    "IU-Verdes": "#9b1b30",
+    "Cs": "#ff5824"
+  },
+  "web": {
+    "nombre": "Qué decide el Ayuntamiento",
+    "correo": "quedecideyecla@gmail.com",
+    "responsable": "Diego Ibáñez Ortuño",
+    "direccion": "https://godiez.github.io/quedecideyecla/",
+    "codigo": "https://github.com/godiez/quedecideyecla"
+  }
+}
